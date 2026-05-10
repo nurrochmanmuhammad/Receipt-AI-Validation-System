@@ -1,0 +1,3 @@
+pillow
+reflex==0.8.26
+google-generativeai
